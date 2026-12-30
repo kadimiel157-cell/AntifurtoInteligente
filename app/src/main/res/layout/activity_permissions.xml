@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Permissões necessárias"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView android:id="@+id/tvSmsStatus" style="@style/StatusLine" />
+        <TextView android:id="@+id/tvLocationStatus" style="@style/StatusLine" />
+        <TextView android:id="@+id/tvBackgroundLocationStatus" style="@style/StatusLine" />
+        <TextView android:id="@+id/tvCameraStatus" style="@style/StatusLine" />
+        <TextView android:id="@+id/tvBatteryStatus" style="@style/StatusLine" />
+
+        <Button
+            android:id="@+id/btnGrantCore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Conceder SMS, localização, câmera e notificações" />
+
+        <Button
+            android:id="@+id/btnGrantBackgroundLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Conceder localização em segundo plano" />
+
+        <Button
+            android:id="@+id/btnBatteryOptimization"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ignorar otimização de bateria (recomendado)" />
+
+    </LinearLayout>
+</ScrollView>

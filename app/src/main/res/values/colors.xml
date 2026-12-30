@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg_dark">#0E1116</color>
+    <color name="surface_dark">#171B22</color>
+    <color name="text_primary">#F2F4F8</color>
+    <color name="text_secondary">#9AA3B2</color>
+
+    <color name="emergency_red">#D7263D</color>
+    <color name="emergency_red_dark">#8C0F22</color>
+    <color name="protection_green">#2ECC71</color>
+    <color name="accent">#3D7BFF</color>
+</resources>
